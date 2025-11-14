@@ -1,0 +1,9 @@
+Services:
+  web:
+    build: .
+    image: osman:latest
+    container_name: baba
+    ports:
+      -"5000:5000"
+    
+
